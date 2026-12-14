@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Mitigating Bias and Data Poisoning in Large Language Model-Based Fraud Detection Pipelines",
+    "authors": [
+      "Gopichand Talluri"
+    ],
+    "year": 2024,
+    "venue": "International Journal of Scientific Research in Computer Science, Engineering and Information Technology",
+    "doi": "10.32628/CSEIT2612329",
+    "url": "https://doi.org/10.32628/CSEIT2612329"
+  },
+  {
+    "title": "Cloud-Native Operationalization of LLMs for Financial Compliance: A Managed AI Platform Approach",
+    "authors": [
+      "Gopichand Talluri"
+    ],
+    "year": 2025,
+    "venue": "International Journal of Scientific Research and Engineering Trends",
+    "url": "https://ijsret.com/2025/07/07/ijsret-volume-11-issue-4-jul-aug-2025/"
+  },
+  {
+    "title": "End-to-End Architecture for Real-Time Legal Document Understanding Using Large Language Models in Financial Systems",
+    "authors": [
+      "Gopichand Talluri",
+      "Eeshwar Talluri",
+      "Navya Veginati"
+    ],
+    "year": 2026,
+    "venue": "13th International Conference on Electrical Engineering, Computer Science and Informatics",
+    "url": "https://ieeexplore.ieee.org/document/11801535/"
+  },
+  {
+    "title": "Metadata-Centric Self-Optimizing ETL Pipeline with ML-Based Workload Forecasting",
+    "authors": [
+      "Gopichand Talluri",
+      "Eeshwar Talluri",
+      "Navya Veginati"
+    ],
+    "year": 2026,
+    "venue": "13th International Conference on Electrical Engineering, Computer Science and Informatics",
+    "url": "https://ieeexplore.ieee.org/document/11801838/"
+  },
+  {
+    "title": "Hybrid Vector-Aware Delta Table Retrieval Framework with Automated Chunking and Query Routing",
+    "authors": [
+      "Gopichand Talluri"
+    ],
+    "year": 2026,
+    "venue": "14th International Conference on Information and Communication Networks",
+    "url": "https://ieeexplore.ieee.org/document/11745099/"
+  },
+  {
+    "title": "Stress-Testing LLM-Based Fraud Detection Pipelines Under Adversarial and High-Load Conditions",
+    "authors": [
+      "Gopichand Talluri"
+    ],
+    "year": 2026,
+    "venue": "International Conference on Computational Modelling, Simulation and Optimization",
+    "doi": "10.23919/ICCMSOCPS00092.2026.00046",
+    "url": "https://ieeexplore.ieee.org/document/11644124/"
+  }
+]

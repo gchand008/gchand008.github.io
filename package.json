@@ -1,0 +1,6 @@
+﻿{
+  "name": "gopichand-website-checks",
+  "private": true,
+  "scripts": {"test:browser": "node test_browser.cjs"},
+  "devDependencies": {"playwright": "1.66.0"}
+}
